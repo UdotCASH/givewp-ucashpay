@@ -10,7 +10,7 @@
  * Text Domain: ucashpay-givewp
  *
  * Status: integration scaffold. GiveWP's $purchase_data shape and some helper names
- * can vary between GiveWP versions — confirm against your installed version and adjust
+ * can vary between GiveWP versions - confirm against your installed version and adjust
  * the gateway hook / payment-creation calls if needed.
  */
 
